@@ -1,5 +1,9 @@
 {
-  "email": "your@email.com",
-  "phone": "+91XXXXXXXXXX",
-  "message": "Let's build something impactful."
+  "headline": "Let's build something impactful.",
+  "supportText": "Available for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!",
+  "email": "jaiwnathvavaldas@gmail.com",
+  "phone": "+91-8309339109",
+  "github": "https://github.com/yourusername",
+  "linkedin": "https://linkedin.com/in/yourusername",
+  "ctaText": "Start a Conversation"
 }

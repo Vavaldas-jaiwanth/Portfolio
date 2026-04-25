@@ -1,16 +1,21 @@
 {
   "backend": {
-    "languages": ["Java", "Node.js"],
-    "frameworks": ["Spring Boot", "Express"],
-    "architecture": ["Microservices", "REST APIs"]
+    "languages": ["Java"],
+    "frameworks": ["Spring Boot"],
+    "architecture": ["Microservices", "REST APIs"],
+    "patterns": ["Async Processing", "Event-driven"],
+    "focus": ["Performance Optimization", "Scalability"]
   },
   "data": {
-    "databases": ["PostgreSQL", "MongoDB", "MySQL"],
-    "handling": ["Query optimization", "Data modeling"]
+    "databases": ["PostgreSQL", "MongoDB"],
+    "concepts": ["Indexing", "Query Optimization"],
+    "design": ["Schema Design", "Normalization"],
+    "scale": ["Large dataset handling"]
   },
   "infra": {
     "tools": ["Docker", "Git"],
-    "deployment": ["CI/CD workflows", "Linux server admin"],
-    "workflow": ["Agile", "Code review"]
+    "deployment": ["CI/CD pipelines"],
+    "workflow": ["Agile", "Code Reviews"],
+    "environment": ["Linux"]
   }
 }

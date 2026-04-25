@@ -4,8 +4,8 @@ import CoreStrengths from '../sections/CoreStrengths';
 import Projects from '../sections/Projects';
 import Experience from '../sections/Experience';
 import TechStack from '../sections/TechStack';
-import educationData from '../content/education.json';
-import contactData from '../content/contact.json';
+import Education from '../sections/Education';
+import Contact from '../sections/Contact';
 
 const MainContainer = () => {
   return (
@@ -18,27 +18,8 @@ const MainContainer = () => {
         <Projects />
         <Experience />
         <TechStack />
-
-        <section id="education" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
-          <div className="text-center">
-            <h2 className="text-4xl font-bold text-gray-600">Education</h2>
-            <div className="text-gray-500 mt-4 font-mono text-sm">
-              <p><strong>{educationData.degree}</strong></p>
-              <p>{educationData.college} - CGPA: {educationData.cgpa}</p>
-            </div>
-          </div>
-        </section>
-
-        <section id="contact" className="min-h-screen flex items-center justify-center border-b border-gray-800/50 last:border-b-0">
-          <div className="text-center">
-            <h2 className="text-4xl font-bold text-gray-600">Contact</h2>
-            <div className="text-gray-500 mt-4 font-mono text-sm">
-              <p>{contactData.email}</p>
-              <p>{contactData.phone}</p>
-              <p>{contactData.message}</p>
-            </div>
-          </div>
-        </section>
+        <Education />
+        <Contact />
 
       </div>
     </main>

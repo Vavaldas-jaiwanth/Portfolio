@@ -13,25 +13,25 @@ const StackPanel = () => {
   const renderJsonStructure = (tabId, data) => {
     return (
       <>
-        <span className="text-gray-400">{"{"}</span>
+        <span className="text-gray-500">{"{"}</span>
         <br />
         <div className="pl-4">
-          <span className="text-green-400">"{tabId}"</span>: <span className="text-gray-400">{"{"}</span>
+          <span className="text-green-500/80 font-bold">"{tabId}"</span>: <span className="text-gray-500">{"{"}</span>
           <br />
           {Object.entries(data).map(([key, values], index, array) => (
             <div key={key} className="pl-4">
-              <span className="text-green-400">"{key}"</span>: <span className="text-gray-400">[</span>
+              <span className="text-green-500/80">"{key}"</span>: <span className="text-gray-500">[</span>
               {values.map((val, vIdx) => (
                 <span key={vIdx}>
-                  <span className="text-purple-400">"{val}"</span>{vIdx < values.length - 1 ? ', ' : ''}
+                  <span className="text-purple-300 font-medium">"{val}"</span>{vIdx < values.length - 1 ? <span className="text-gray-500">, </span> : ''}
                 </span>
               ))}
-              <span className="text-gray-400">]</span>{index < array.length - 1 ? ',' : ''}
+              <span className="text-gray-500">]</span>{index < array.length - 1 ? <span className="text-gray-500">,</span> : ''}
             </div>
           ))}
-          <span className="text-gray-400">{"}"}</span>
+          <span className="text-gray-500">{"}"}</span>
         </div>
-        <span className="text-gray-400">{"}"}</span>
+        <span className="text-gray-500">{"}"}</span>
       </>
     );
   };
@@ -51,13 +51,13 @@ const StackPanel = () => {
           <button
             key={tab.id}
             onClick={() => setActiveTab(tab.id)}
-            className={`px-5 py-4 text-xs font-mono text-left flex items-center gap-2 transition-colors whitespace-nowrap lg:whitespace-normal border-b-2 lg:border-b-0 lg:border-l-2 ${
+            className={`px-5 py-4 text-xs font-mono text-left flex items-center gap-2 transition-all whitespace-nowrap lg:whitespace-normal border-b-2 lg:border-b-0 lg:border-l-2 ${
               activeTab === tab.id 
-                ? 'bg-[#111827] text-green-400 border-green-400' 
-                : 'text-gray-500 hover:bg-[#111827]/50 hover:text-gray-300 border-transparent'
+                ? 'bg-[#0a0e1a] text-green-400 border-green-400 font-bold' 
+                : 'text-gray-400 hover:bg-[#111827] hover:text-gray-200 border-transparent'
             }`}
           >
-            <span className="text-gray-600 font-bold">{`{}`}</span> {tab.label}
+            <span className={`font-bold ${activeTab === tab.id ? 'text-green-500' : 'text-gray-600'}`}>{`{}`}</span> {tab.label}
           </button>
         ))}
       </div>
@@ -66,7 +66,7 @@ const StackPanel = () => {
       <div className="p-6 font-mono text-sm flex-1 overflow-x-auto bg-[#0a0e1a]">
         <pre className="text-left leading-relaxed">
           <span className="text-gray-600 italic mb-6 block">
-            // Architecture configuration loaded for {activeTab}
+            // System configuration map for {activeTab} stack
           </span>
           {renderJsonStructure(activeTab, stackData[activeTab])}
         </pre>

@@ -9,7 +9,7 @@ const TechStack = () => {
       </div>
       
       <p className="text-gray-400 max-w-2xl text-sm leading-relaxed">
-        Engineering depth structured as a configuration module.
+        System-level view of tools, architecture, and workflows.
       </p>
 
       <StackPanel />
