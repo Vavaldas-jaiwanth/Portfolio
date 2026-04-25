@@ -2,10 +2,33 @@
   {
     "role": "Associate Engineer",
     "company": "OpenText",
-    "duration": "2025 - Present",
+    "duration": "Mar 2025 - Present",
     "points": [
-      "Built APIs",
-      "Improved performance"
-    ]
+      "Built backend services for enterprise disk-security platform.",
+      "Integrated antivirus engines (Microsoft Defender, ClamAV).",
+      "Reduced system overhead by 30% using async processing.",
+      "Delivered 12+ production releases with zero incidents."
+    ],
+    "codeSnippet": {
+      "role": "Backend",
+      "stack": ["Java", "Spring", "Microservices"],
+      "impact": ["Reduced overhead by 30%", "Zero incidents"]
+    }
+  },
+  {
+    "role": "Backend Intern",
+    "company": "OpenText",
+    "duration": "Oct 2024 - Mar 2025",
+    "points": [
+      "Developed Spring Boot APIs for e-reporting system.",
+      "Improved SQL performance by 25% on large datasets.",
+      "Automated workflows reducing manual effort by 60%.",
+      "Fixed 15+ backend issues."
+    ],
+    "codeSnippet": {
+      "role": "Intern",
+      "stack": ["Java", "Spring Boot", "SQL"],
+      "impact": ["Improved performance by 25%", "Automated workflows"]
+    }
   }
 ]

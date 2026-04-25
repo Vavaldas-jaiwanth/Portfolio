@@ -2,7 +2,7 @@ import Hero from '../sections/Hero';
 import Metrics from '../sections/Metrics';
 import CoreStrengths from '../sections/CoreStrengths';
 import Projects from '../sections/Projects';
-import experienceData from '../content/experience.json';
+import Experience from '../sections/Experience';
 import stackData from '../content/stack.json';
 import educationData from '../content/education.json';
 import contactData from '../content/contact.json';
@@ -16,20 +16,7 @@ const MainContainer = () => {
         <Metrics />
         <CoreStrengths />
         <Projects />
-
-        <section id="experience" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
-          <div className="text-center">
-            <h2 className="text-4xl font-bold text-gray-600">Experience</h2>
-            <div className="text-gray-500 mt-4 font-mono text-sm flex flex-col gap-4">
-              {experienceData.map((exp, index) => (
-                <div key={index}>
-                  <strong>{exp.role} @ {exp.company}</strong>
-                  <p>{exp.duration}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Experience />
 
         <section id="stack" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
           <div className="text-center">

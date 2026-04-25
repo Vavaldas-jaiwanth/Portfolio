@@ -1,7 +1,7 @@
 const StrengthCard = ({ title, points, isPrimary }) => {
   return (
-    <div className={`border border-gray-700 bg-[#0d1117] rounded-xl flex flex-col hover:border-green-400 transition-colors h-full ${isPrimary ? 'p-10' : 'p-6 opacity-75 hover:opacity-100'}`}>
-      <h3 className={`text-gray-100 font-bold mb-4 ${isPrimary ? 'text-2xl' : 'text-lg'}`}>
+    <div className={`border border-gray-700 bg-[#0d1117] rounded-xl flex flex-col hover:border-green-400 transition-colors h-full ${isPrimary ? 'p-8 shadow-lg shadow-black/20' : 'p-6 opacity-90 hover:opacity-100'}`}>
+      <h3 className={`text-gray-100 font-bold mb-4 ${isPrimary ? 'text-2xl' : 'text-xl'}`}>
         {title}
       </h3>
       <ul className="text-gray-400 font-mono text-sm space-y-2.5">
