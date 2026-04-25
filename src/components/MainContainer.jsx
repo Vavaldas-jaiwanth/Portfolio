@@ -1,4 +1,4 @@
-import heroData from '../content/hero.json';
+import Hero from '../sections/Hero';
 import metricsData from '../content/metrics.json';
 import strengthsData from '../content/strengths.json';
 import projectsData from '../content/projects.json';
@@ -12,12 +12,7 @@ const MainContainer = () => {
     <main className="flex-1 overflow-y-auto bg-gray-900">
       <div className="max-w-6xl mx-auto px-8">
         
-        <section id="home" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
-          <div className="text-center">
-            <h2 className="text-4xl font-bold text-gray-600">{heroData.name}</h2>
-            <p className="text-gray-500 mt-4 font-mono text-sm">{heroData.role}</p>
-          </div>
-        </section>
+        <Hero />
 
         <section id="metrics" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
           <div className="text-center">
