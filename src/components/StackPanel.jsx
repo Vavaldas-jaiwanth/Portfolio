@@ -10,65 +10,58 @@ const StackPanel = () => {
     { id: 'infra', label: 'infra.json' }
   ];
 
-  const renderJsonStructure = (tabId, data) => {
+  const renderJsonStructure = (data) => {
     return (
       <>
-        <span className="text-gray-500">{"{"}</span>
+        <span className="text-on-surface-variant">{"{"}</span>
         <br />
-        <div className="pl-4">
-          <span className="text-green-500/80 font-bold">"{tabId}"</span>: <span className="text-gray-500">{"{"}</span>
-          <br />
-          {Object.entries(data).map(([key, values], index, array) => (
-            <div key={key} className="pl-4">
-              <span className="text-green-500/80">"{key}"</span>: <span className="text-gray-500">[</span>
-              {values.map((val, vIdx) => (
-                <span key={vIdx}>
-                  <span className="text-purple-300 font-medium">"{val}"</span>{vIdx < values.length - 1 ? <span className="text-gray-500">, </span> : ''}
-                </span>
-              ))}
-              <span className="text-gray-500">]</span>{index < array.length - 1 ? <span className="text-gray-500">,</span> : ''}
-            </div>
-          ))}
-          <span className="text-gray-500">{"}"}</span>
-        </div>
-        <span className="text-gray-500">{"}"}</span>
+        {Object.entries(data).map(([key, values], index, array) => (
+          <div key={key} className="pl-4">
+            <span className="text-primary">"{key}"</span>: <span className="text-on-surface-variant">[</span>
+            {values.map((val, vIdx) => (
+              <span key={vIdx}>
+                <span className="text-[#AFA9EC]">"{val}"</span>{vIdx < values.length - 1 ? <span className="text-on-surface-variant">, </span> : ''}
+              </span>
+            ))}
+            <span className="text-on-surface-variant">]</span>{index < array.length - 1 ? <span className="text-on-surface-variant">,</span> : ''}
+          </div>
+        ))}
+        <span className="text-on-surface-variant">{"}"}</span>
       </>
     );
   };
 
   return (
-    <div className="border border-gray-700 rounded-xl bg-[#0d1117] flex flex-col lg:flex-row overflow-hidden shadow-lg shadow-green-500/5 mt-8">
+    <div className="border border-outline-variant rounded bg-[#0d1117] overflow-hidden flex flex-col lg:flex-row">
       
-      {/* Left side: Tabs */}
-      <div className="flex flex-row lg:flex-col border-b lg:border-b-0 lg:border-r border-gray-700 bg-gray-800/50 min-w-[200px] overflow-x-auto">
-        <div className="p-3 border-b border-gray-700 flex items-center gap-2 lg:hidden min-w-[60px]">
-          <div className="w-3 h-3 rounded-full bg-red-500 shrink-0"></div>
-          <div className="w-3 h-3 rounded-full bg-yellow-500 shrink-0"></div>
-          <div className="w-3 h-3 rounded-full bg-green-500 shrink-0"></div>
+      <div className="flex flex-row lg:flex-col border-b lg:border-b-0 lg:border-r border-outline-variant bg-surface-dim min-w-[200px] overflow-x-auto">
+        <div className="p-3 border-b border-outline-variant flex items-center gap-2 lg:hidden min-w-[60px]">
+          <div className="w-3 h-3 rounded-full bg-error"></div>
+          <div className="w-3 h-3 rounded-full bg-secondary"></div>
+          <div className="w-3 h-3 rounded-full bg-primary"></div>
         </div>
         
         {tabs.map((tab) => (
-          <button
+          <div
             key={tab.id}
             onClick={() => setActiveTab(tab.id)}
-            className={`px-5 py-4 text-xs font-mono text-left flex items-center gap-2 transition-all whitespace-nowrap lg:whitespace-normal border-b-2 lg:border-b-0 lg:border-l-2 ${
+            className={`px-4 py-3 font-code-block text-xs flex items-center gap-2 cursor-pointer transition-colors whitespace-nowrap lg:whitespace-normal border-b-2 lg:border-b-0 lg:border-l-2 ${
               activeTab === tab.id 
-                ? 'bg-[#0a0e1a] text-green-400 border-green-400 font-bold' 
-                : 'text-gray-400 hover:bg-[#111827] hover:text-gray-200 border-transparent'
+                ? 'bg-[#111827] text-primary border-primary' 
+                : 'text-outline hover:bg-[#111827] hover:text-on-surface border-transparent'
             }`}
           >
-            <span className={`font-bold ${activeTab === tab.id ? 'text-green-500' : 'text-gray-600'}`}>{`{}`}</span> {tab.label}
-          </button>
+            <span className="material-symbols-outlined text-[16px]">data_object</span> {tab.label}
+          </div>
         ))}
       </div>
 
-      {/* Right side: Code Panel */}
-      <div className="p-6 font-mono text-sm flex-1 overflow-x-auto bg-[#0a0e1a]">
-        <pre className="text-left leading-relaxed">
-          <span className="text-gray-600 italic mb-6 block">
+      <div className="p-6 font-code-block text-[14px] flex-1 overflow-x-auto text-left">
+        <pre className="text-on-surface-variant leading-relaxed">
+          <span className="text-outline-variant italic mb-2 block">
             // System configuration map for {activeTab} stack
           </span>
-          {renderJsonStructure(activeTab, stackData[activeTab])}
+          {renderJsonStructure(stackData[activeTab])}
         </pre>
       </div>
 

@@ -32,7 +32,7 @@ const ExperienceItem = ({ exp, index }) => {
 
       {/* Code Snippet Container */}
       <div className={`md:w-1/2 flex flex-col mt-6 md:mt-0 ${isLeft ? 'md:pl-12 items-start' : 'md:pr-12 items-end'}`}>
-        <div className="border border-gray-700 bg-[#0d1117] rounded-xl overflow-hidden w-full max-w-sm shadow-lg shadow-green-500/5">
+        <div className="border border-gray-700 bg-[#0d1117] rounded-xl overflow-hidden w-full max-w-sm shadow-lg shadow-green-500/5 transition-all duration-300 hover:-translate-y-1 hover:shadow-green-500/10 hover:border-gray-600">
           <div className="h-6 border-b border-gray-700 bg-gray-800 flex items-center px-3 gap-1.5">
             <div className="w-2.5 h-2.5 rounded-full bg-gray-500"></div>
             <span className="ml-auto font-mono text-[9px] text-gray-400">payload.json</span>

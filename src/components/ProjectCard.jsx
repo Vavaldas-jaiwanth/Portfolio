@@ -1,11 +1,11 @@
 const ProjectCard = ({ project }) => {
   return (
-    <div className="border border-gray-700 bg-[#0d1117] p-6 flex flex-col hover:border-green-400 transition-colors rounded-xl min-h-[360px] h-full">
+    <div className="border border-gray-700 bg-[#0d1117] p-6 flex flex-col hover:border-green-400 transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg hover:shadow-green-500/10 cursor-default rounded-xl min-h-[360px] h-full">
       <div className="text-[10px] font-bold text-green-400 mb-4 tracking-widest opacity-80 uppercase w-max">
         [ PROJECT://{project.name.toUpperCase().replace(/\s+/g, '_')} ] STATUS: {project.status || 'ACTIVE'}
       </div>
       <h3 className="text-2xl text-gray-100 font-bold mb-3">{project.name}</h3>
-      <p className="text-sm text-gray-400 mb-4 flex-1">
+      <p className="text-sm text-gray-400 mb-4 flex-1 leading-relaxed">
         {project.description}
       </p>
       
