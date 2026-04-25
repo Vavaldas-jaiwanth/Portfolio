@@ -1,7 +1,7 @@
 import Hero from '../sections/Hero';
 import Metrics from '../sections/Metrics';
 import CoreStrengths from '../sections/CoreStrengths';
-import projectsData from '../content/projects.json';
+import Projects from '../sections/Projects';
 import experienceData from '../content/experience.json';
 import stackData from '../content/stack.json';
 import educationData from '../content/education.json';
@@ -15,20 +15,7 @@ const MainContainer = () => {
         <Hero />
         <Metrics />
         <CoreStrengths />
-
-        <section id="projects" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
-          <div className="text-center">
-            <h2 className="text-4xl font-bold text-gray-600">Projects</h2>
-            <div className="text-gray-500 mt-4 font-mono text-sm flex flex-col gap-4">
-              {projectsData.map((project, index) => (
-                <div key={index}>
-                  <strong>{project.name}</strong> - {project.impact}
-                  <p>{project.tech.join(', ')}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Projects />
 
         <section id="experience" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
           <div className="text-center">

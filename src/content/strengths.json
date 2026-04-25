@@ -18,9 +18,5 @@
   {
     "title": "Production Readiness",
     "points": ["12+ Stable Releases", "Zero Production Incidents"]
-  },
-  {
-    "title": "AI & LLM Integration",
-    "points": ["Stable Diffusion Pipelines", "Prompt Engineering Logic"]
   }
 ]

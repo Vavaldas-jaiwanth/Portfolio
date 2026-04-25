@@ -1,8 +1,23 @@
 [
   {
     "name": "Alert Zone",
-    "description": "Short description",
-    "impact": "92% precision, <200ms latency",
-    "tech": ["Node.js", "React", "MongoDB"]
+    "description": "Real-time disaster management system with geolocation alerts and live tracking.",
+    "impact": "92% location precision and sub-200ms alerts.",
+    "tech": ["Node.js", "React", "Socket.io", "MongoDB"],
+    "status": "ACTIVE"
+  },
+  {
+    "name": "Malware Defender",
+    "description": "ML-based system to classify executable files as malware or safe.",
+    "impact": "High accuracy real-time detection system.",
+    "tech": ["Python", "Scikit-learn", "Streamlit"],
+    "status": "ACTIVE"
+  },
+  {
+    "name": "Imaginify",
+    "description": "AI-based image generation system using Stable Diffusion.",
+    "impact": "End-to-end text-to-image pipeline with improved output relevance.",
+    "tech": ["Python", "Stable Diffusion", "LLM"],
+    "status": "ACTIVE"
   }
 ]
