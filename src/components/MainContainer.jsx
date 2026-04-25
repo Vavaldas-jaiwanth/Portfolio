@@ -1,5 +1,5 @@
 import Hero from '../sections/Hero';
-import metricsData from '../content/metrics.json';
+import Metrics from '../sections/Metrics';
 import strengthsData from '../content/strengths.json';
 import projectsData from '../content/projects.json';
 import experienceData from '../content/experience.json';
@@ -13,18 +13,7 @@ const MainContainer = () => {
       <div className="max-w-6xl mx-auto px-8">
         
         <Hero />
-
-        <section id="metrics" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
-          <div className="text-center">
-            <h2 className="text-4xl font-bold text-gray-600">Metrics</h2>
-            <div className="text-gray-500 mt-4 font-mono text-sm flex flex-col gap-2">
-              <p>{metricsData.primary.label}: {metricsData.primary.value}</p>
-              {metricsData.secondary.map((metric, index) => (
-                <p key={index}>{metric.label}: {metric.value}</p>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Metrics />
 
         <section id="strengths" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
           <div className="text-center">
