@@ -13,11 +13,11 @@ const MainContainer = () => {
     <main className="flex-1 overflow-y-auto overflow-x-hidden p-6 lg:p-12 scroll-smooth bg-[#0a0e1a]">
       <div className="max-w-[1440px] mx-auto w-full flex flex-col gap-24">
         <FadeIn><Hero /></FadeIn>
-        <FadeIn><Metrics /></FadeIn>
         <FadeIn><CoreStrengths /></FadeIn>
         <FadeIn><Projects /></FadeIn>
         <FadeIn><Experience /></FadeIn>
         <FadeIn><TechStack /></FadeIn>
+        <FadeIn><Metrics /></FadeIn>
         <FadeIn><Education /></FadeIn>
         <FadeIn><Contact /></FadeIn>
       </div>

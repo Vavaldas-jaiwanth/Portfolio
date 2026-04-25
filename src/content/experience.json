@@ -11,8 +11,8 @@
     ],
     "codeSnippet": {
       "role": "Backend",
-      "stack": ["Java", "Spring", "Microservices"],
-      "impact": ["Reduced overhead by 30%", "Zero incidents"]
+      "stack": ["Java", "Spring Boot", "Microservices"],
+      "impact": ["Reduced overhead by 30%", "Zero production incidents"]
     }
   },
   {
@@ -24,11 +24,6 @@
       "Improved SQL performance by 25% on large datasets.",
       "Automated workflows reducing manual effort by 60%.",
       "Fixed 15+ backend issues."
-    ],
-    "codeSnippet": {
-      "role": "Intern",
-      "stack": ["Java", "Spring Boot", "SQL"],
-      "impact": ["Improved performance by 25%", "Automated workflows"]
-    }
+    ]
   }
 ]

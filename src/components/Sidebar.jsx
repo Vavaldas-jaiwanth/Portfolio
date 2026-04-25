@@ -2,14 +2,13 @@ import React from 'react';
 
 const Sidebar = () => {
   const navLinks = [
-    { name: 'hero', icon: 'person' },
-    { name: 'metrics', icon: 'bar_chart' },
-    { name: 'strengths', icon: 'bolt' },
-    { name: 'projects', icon: 'folder_special' },
-    { name: 'experience', icon: 'history' },
-    { name: 'stack', icon: 'layers' },
-    { name: 'education', icon: 'school' },
-    { name: 'contact', icon: 'alternate_email' }
+    { name: 'profile', id: 'hero', method: 'GET' },
+    { name: 'strengths', id: 'strengths', method: 'GET' },
+    { name: 'projects', id: 'projects', method: 'GET' },
+    { name: 'experience', id: 'experience', method: 'GET' },
+    { name: 'stack', id: 'stack', method: 'GET' },
+    { name: 'metrics', id: 'metrics', method: 'GET' },
+    { name: 'education', id: 'education', method: 'GET' }
   ];
 
   return (
@@ -24,21 +23,31 @@ const Sidebar = () => {
 
       <div className="flex-1 overflow-y-auto py-4 flex flex-col gap-1">
         <p className="px-6 mb-2 font-inter text-xs font-bold tracking-widest uppercase text-slate-500">INTRODUCTION</p>
-        {navLinks.map((link, index) => (
-          <a 
-            key={index} 
-            href={`#${link.name}`} 
-            className={`pl-4 py-2 hover:bg-[#1e2d40] hover:text-primary cursor-pointer active:opacity-80 flex items-center gap-3 ml-2 mr-4 rounded-r-DEFAULT font-label-caps text-label-caps transition-colors ${index === 0 ? 'border-l-2 border-primary text-white bg-[#111827]' : 'text-slate-500 border-l-2 border-transparent'}`}
-          >
-            <span className="material-symbols-outlined text-[18px]">{link.icon}</span>
-            /{link.name}
-          </a>
-        ))}
+        
+        {navLinks.map((link, index) => {
+          const isActive = index === 0;
+          return (
+            <a 
+              key={index} 
+              href={`#${link.id}`} 
+              className={`pl-4 py-2 hover:bg-[#141c2e] cursor-pointer flex items-center gap-3 ml-2 mr-4 rounded-r-DEFAULT transition-colors ${isActive ? 'border-l-[2px] border-primary bg-[#111827]' : 'border-l-[2px] border-transparent'}`}
+            >
+              <span className="bg-[#2a1f00] text-[#EF9F27] font-bold text-[9px] rounded-[3px] px-[6px] py-[1px] leading-tight shrink-0 tracking-wider">GET</span>
+              <span className={`font-code-block text-[13px] ${isActive ? 'text-[#f0f6fc]' : 'text-[#6e7f96]'}`}>/{link.name}</span>
+            </a>
+          );
+        })}
       </div>
 
       <div className="p-4 border-t border-[#1e2d40]">
-        <a href="#contact" className="block w-full bg-primary text-black text-center py-3 font-label-caps text-label-caps hover:bg-opacity-90 transition-opacity">
-          CONTACT ME
+        <div className="w-full flex items-center justify-center gap-2 mb-4">
+          <span className="w-2 h-0.5 bg-[#1e2d40]"></span>
+          <span className="w-2 h-0.5 bg-[#1e2d40]"></span>
+          <span className="w-2 h-0.5 bg-[#1e2d40]"></span>
+        </div>
+        <a href="#contact" className="pl-4 py-2 hover:bg-[#141c2e] cursor-pointer flex items-center gap-3 ml-2 mr-4 rounded-r-DEFAULT transition-colors border-l-[2px] border-transparent">
+          <span className="bg-[#002a1e] text-[#5DCAA5] font-bold text-[9px] rounded-[3px] px-[6px] py-[1px] leading-tight shrink-0 tracking-wider">POST</span>
+          <span className="font-code-block text-[13px] text-[#6e7f96]">/contact</span>
         </a>
       </div>
     </nav>

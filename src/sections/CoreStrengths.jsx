@@ -6,7 +6,7 @@ const CoreStrengths = () => {
   return (
     <section id="strengths" className="flex flex-col gap-8 scroll-mt-24">
       <div className="flex items-center gap-4">
-        <h2 className="font-h2 text-[24px] font-semibold text-on-surface">Core Strengths.</h2>
+        <h2 className="font-h2 text-[24px] font-semibold text-on-surface border-l-[3px] border-primary pl-[10px]">Core Strengths.</h2>
         <div className="h-[1px] bg-outline-variant flex-1"></div>
       </div>
       
