@@ -3,7 +3,7 @@ import Metrics from '../sections/Metrics';
 import CoreStrengths from '../sections/CoreStrengths';
 import Projects from '../sections/Projects';
 import Experience from '../sections/Experience';
-import stackData from '../content/stack.json';
+import TechStack from '../sections/TechStack';
 import educationData from '../content/education.json';
 import contactData from '../content/contact.json';
 
@@ -17,19 +17,7 @@ const MainContainer = () => {
         <CoreStrengths />
         <Projects />
         <Experience />
-
-        <section id="stack" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
-          <div className="text-center">
-            <h2 className="text-4xl font-bold text-gray-600">Tech Stack</h2>
-            <div className="text-gray-500 mt-4 font-mono text-sm flex flex-col gap-2">
-              {Object.entries(stackData).map(([category, techs]) => (
-                <p key={category} className="capitalize">
-                  <strong>{category}:</strong> {techs.join(', ')}
-                </p>
-              ))}
-            </div>
-          </div>
-        </section>
+        <TechStack />
 
         <section id="education" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
           <div className="text-center">

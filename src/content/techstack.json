@@ -1,0 +1,16 @@
+{
+  "backend": {
+    "languages": ["Java", "Node.js"],
+    "frameworks": ["Spring Boot", "Express"],
+    "architecture": ["Microservices", "REST APIs"]
+  },
+  "data": {
+    "databases": ["PostgreSQL", "MongoDB", "MySQL"],
+    "handling": ["Query optimization", "Data modeling"]
+  },
+  "infra": {
+    "tools": ["Docker", "Git"],
+    "deployment": ["CI/CD workflows", "Linux server admin"],
+    "workflow": ["Agile", "Code review"]
+  }
+}
