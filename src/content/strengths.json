@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Backend Engineering",
+    "points": ["REST APIs", "Microservices", "Concurrency"]
+  },
+  {
+    "title": "Performance Optimization",
+    "points": ["Latency reduction", "Query tuning"]
+  }
+]

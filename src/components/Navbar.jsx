@@ -1,3 +1,5 @@
+import heroData from '../content/hero.json';
+
 const Navbar = () => {
   return (
     <header className="h-16 bg-gray-800 flex items-center justify-between px-6 border-b border-gray-700 flex-shrink-0">
@@ -14,7 +16,7 @@ const Navbar = () => {
           <span className="text-xs font-mono text-green-400">SYS ONLINE</span>
         </div>
         <div className="text-sm font-medium text-gray-200">
-          Developer
+          {heroData.name}
         </div>
       </div>
     </header>

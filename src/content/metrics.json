@@ -1,0 +1,12 @@
+{
+  "primary": {
+    "value": "650+",
+    "label": "LeetCode Problems Solved"
+  },
+  "secondary": [
+    { "label": "CodeChef", "value": "3★" },
+    { "label": "Codeforces", "value": "Pupil" },
+    { "label": "SIH", "value": "Runner-Up" },
+    { "label": "Production Releases", "value": "12+" }
+  ]
+}

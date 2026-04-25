@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Alert Zone",
+    "description": "Short description",
+    "impact": "92% precision, <200ms latency",
+    "tech": ["Node.js", "React", "MongoDB"]
+  }
+]

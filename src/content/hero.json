@@ -1,0 +1,13 @@
+{
+  "name": "Jaiwanth Vavaldas",
+  "role": "Full-Stack Backend Engineer | Java, Spring Boot | AI Systems",
+  "description": "Short introduction text",
+  "badges": ["650+ LeetCode", "SIH Top 2"],
+  "terminal": {
+    "lines": [
+      "Initializing engineer profile...",
+      "Loading skills...",
+      "System ready"
+    ]
+  }
+}
