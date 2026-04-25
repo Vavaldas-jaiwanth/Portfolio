@@ -1,6 +1,6 @@
 import Hero from '../sections/Hero';
 import Metrics from '../sections/Metrics';
-import strengthsData from '../content/strengths.json';
+import CoreStrengths from '../sections/CoreStrengths';
 import projectsData from '../content/projects.json';
 import experienceData from '../content/experience.json';
 import stackData from '../content/stack.json';
@@ -14,20 +14,7 @@ const MainContainer = () => {
         
         <Hero />
         <Metrics />
-
-        <section id="strengths" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
-          <div className="text-center">
-            <h2 className="text-4xl font-bold text-gray-600">Strengths</h2>
-            <div className="text-gray-500 mt-4 font-mono text-sm flex flex-col gap-4">
-              {strengthsData.map((strength, index) => (
-                <div key={index}>
-                  <strong>{strength.title}</strong>
-                  <p>{strength.points.join(', ')}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <CoreStrengths />
 
         <section id="projects" className="min-h-screen flex items-center justify-center border-b border-gray-800/50">
           <div className="text-center">
