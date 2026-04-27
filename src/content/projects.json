@@ -1,7 +1,7 @@
 [
   {
     "name": "Alert Zone",
-    "github": "https://github.com/jaiwanth/alert-zone",
+    "github": "https://github.com/Vavaldas-jaiwanth/Alert-main",
     "demo": "",
     "architecture_link": "",
     "status": "OFFLINE",
@@ -30,7 +30,7 @@
   },
   {
     "name": "Malware Defender",
-    "github": "https://github.com/jaiwanth/malware-defender",
+    "github": "https://github.com/Vavaldas-jaiwanth/MalwareDetection",
     "demo": "",
     "architecture_link": "",
     "status": "OFFLINE",
@@ -58,7 +58,7 @@
   },
   {
     "name": "Imaginify",
-    "github": "https://github.com/jaiwanth/imaginify",
+    "github": "",
     "demo": "",
     "architecture_link": "",
     "status": "OFFLINE",
