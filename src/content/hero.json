@@ -1,8 +1,16 @@
 {
   "name": "Jaiwanth Vavaldas",
-  "role": "Full-Stack Backend Engineer | Java, Spring Boot | AI Systems",
-  "description": "Short introduction text",
-  "badges": ["650+ LeetCode", "SIH Top 2"],
+  "roles": [
+    "Backend-Focused Full-Stack Engineer",
+    "Java & Spring Boot Systems Engineer",
+    "AI-Integrated Application Developer"
+  ],
+  "description": "Backend-driven full-stack engineer experienced in building and scaling production-grade systems with Java and Spring Boot. Delivered measurable performance improvements and reliable deployments in enterprise environments. Expanding into AI-integrated applications, combining system design with intelligent workflows for real-world use cases.",
+  "badges": [
+    "750+ LeetCode",
+    "3★ Codechef",
+    "SIH Top 2"
+  ],
   "terminal": {
     "lines": [
       "Initializing engineer profile...",

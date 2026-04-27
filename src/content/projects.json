@@ -1,23 +1,86 @@
 [
   {
     "name": "Alert Zone",
-    "description": "Real-time disaster management system with geolocation alerts and live tracking.",
-    "impact": "92% location precision and sub-200ms alerts.",
-    "tech": ["Node.js", "React", "Socket.io", "MongoDB"],
-    "status": "ACTIVE"
+    "github": "https://github.com/jaiwanth/alert-zone",
+    "demo": "",
+    "architecture_link": "",
+    "status": "OFFLINE",
+    "metrics": [
+      "Real-time SOS alert routing",
+      "Geolocation-based alert distribution",
+      "Basic risk clustering implementation"
+    ],
+    "description": "Real-time disaster response system enabling users to send SOS alerts that are routed to nearby agencies using geolocation and prioritization logic.",
+    "problem_statement": "During disasters, delayed communication and lack of real-time situational awareness lead to inefficient response and resource allocation.",
+    "key_features": [
+      "SOS-based emergency alert system with geolocation tracking",
+      "Nearest-agency routing using distance-based logic",
+      "Risk zone identification based on alert density",
+      "Role-based system for users and responders"
+    ],
+    "challenges": "Handling concurrent SOS requests while ensuring fair distribution and maintaining accuracy of browser-based geolocation data.",
+    "impact": "Selected as SIH Runner-Up; demonstrated a working prototype capable of real-time alert routing and risk visualization.",
+    "tech": [
+      "Node.js",
+      "Express",
+      "React",
+      "MongoDB",
+      "Geolocation API"
+    ]
   },
   {
     "name": "Malware Defender",
-    "description": "ML-based system to classify executable files as malware or safe.",
-    "impact": "High accuracy real-time detection system.",
-    "tech": ["Python", "Scikit-learn", "Streamlit"],
-    "status": "ACTIVE"
+    "github": "https://github.com/jaiwanth/malware-defender",
+    "demo": "",
+    "architecture_link": "",
+    "status": "OFFLINE",
+    "metrics": [
+      "Feature-based malware classification",
+      "Random Forest model implementation",
+      "Interactive Streamlit interface"
+    ],
+    "description": "Machine learning-based malware detection system that classifies executable files as malicious or benign using feature extraction and supervised learning.",
+    "problem_statement": "Traditional antivirus systems rely on signature-based detection, making them ineffective against new or unseen malware variants.",
+    "key_features": [
+      "Feature extraction from executable files",
+      "Correlation-based feature selection",
+      "Random Forest classification model",
+      "Streamlit UI for real-time prediction"
+    ],
+    "challenges": "Identifying meaningful features for classification and handling potential data imbalance to avoid overfitting.",
+    "impact": "Built an end-to-end ML pipeline demonstrating practical application of feature engineering and ensemble learning for security use cases.",
+    "tech": [
+      "Python",
+      "Scikit-learn",
+      "Pandas",
+      "Streamlit"
+    ]
   },
   {
     "name": "Imaginify",
-    "description": "AI-based image generation system using Stable Diffusion.",
-    "impact": "End-to-end text-to-image pipeline with improved output relevance.",
-    "tech": ["Python", "Stable Diffusion", "LLM"],
-    "status": "ACTIVE"
+    "github": "https://github.com/jaiwanth/imaginify",
+    "demo": "",
+    "architecture_link": "",
+    "status": "OFFLINE",
+    "metrics": [
+      "Stable Diffusion pipeline integration",
+      "Prompt-driven image generation",
+      "End-to-end generation workflow"
+    ],
+    "description": "Generative AI system that converts text prompts into images using Stable Diffusion, focusing on understanding diffusion models and prompt conditioning.",
+    "problem_statement": "High-quality image generation tools are often inaccessible to non-technical users due to hardware constraints and complex workflows.",
+    "key_features": [
+      "Text-to-image generation using Stable Diffusion",
+      "Prompt engineering for output control",
+      "End-to-end pipeline from input prompt to generated image"
+    ],
+    "challenges": "Managing high compute requirements and latency during image generation while maintaining output quality.",
+    "impact": "Demonstrated practical integration of generative AI models and understanding of diffusion-based image synthesis.",
+    "tech": [
+      "Python",
+      "Stable Diffusion",
+      "PyTorch",
+      "Colab"
+    ]
   }
 ]

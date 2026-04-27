@@ -40,6 +40,13 @@ body {
   }
 }
 
+/* Tactical Native SVG Crosshair Cursor (Zero Latency) */
+@media (pointer: fine) {
+  body, a, button, input, textarea, select, [role="button"], label {
+    cursor: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 2V6M12 18V22M2 12H6M18 12H22' stroke='%235DCAA5' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") 12 12, auto;
+  }
+}
+
 .material-symbols-outlined {
   font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
 }
@@ -50,5 +57,19 @@ body {
 ::-webkit-scrollbar-thumb { background: #1e2d40; border-radius: 4px; }
 ::-webkit-scrollbar-thumb:hover { background: #3d4944; }
 
-.blink { animation: blinker 1s linear infinite; }
+.blink { animation: blinker 1s step-end infinite; }
 @keyframes blinker { 50% { opacity: 0; } }
+
+@keyframes neon-flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% {
+    text-shadow: 1px 1px 0px #1e2d40, 2px 2px 0px #1e2d40, 3px 3px 0px #0a0e1a, 0 0 8px rgba(93, 202, 165, 0.6);
+    opacity: 1;
+  }
+  20%, 24%, 55% {
+    text-shadow: 1px 1px 0px #1e2d40, 2px 2px 0px #1e2d40, 3px 3px 0px #0a0e1a;
+    opacity: 0.3;
+  }
+}
+.animate-neon {
+  animation: neon-flicker 3s infinite alternate;
+}

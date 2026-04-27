@@ -2,28 +2,51 @@
   {
     "role": "Associate Engineer",
     "company": "OpenText",
-    "duration": "Mar 2025 - Present",
+    "duration": "Mar 2025 - Mar 2026",
     "points": [
-      "Built backend services for enterprise disk-security platform.",
-      "Integrated antivirus engines (Microsoft Defender, ClamAV).",
-      "Reduced system overhead by 30% using async processing.",
-      "Delivered 12+ production releases with zero incidents."
+      "Designed and implemented RESTful APIs using Jakarta EE (JAX-RS) for enterprise data protection systems.",
+      "Engineered malware scanning workflows integrating Microsoft Defender and ClamAV into Data Protector.",
+      "Contributed to schema design and backend workflows for new security features.",
+      "Implemented Point-In-Time Recovery (PITR) for SAP HANA databases using Data Protector.",
+      "Optimized backend processing using asynchronous logic, reducing system overhead by ~30%.",
+      "Delivered 12+ production releases with zero incidents in a high-reliability environment."
     ],
     "codeSnippet": {
-      "role": "Backend",
-      "stack": ["Java", "Spring Boot", "Microservices"],
-      "impact": ["Reduced overhead by 30%", "Zero production incidents"]
+      "stack": [
+        "Java",
+        "Jakarta EE (JAX-RS)",
+        "Spring Boot",
+        "SAP HANA"
+      ],
+      "impact": [
+        "30% reduction in system overhead",
+        "Zero production incidents across 12+ releases",
+        "Enterprise-grade security workflow integration"
+      ]
     }
   },
   {
-    "role": "Backend Intern",
+    "role": "Associate Engineer Intern",
     "company": "OpenText",
     "duration": "Oct 2024 - Mar 2025",
     "points": [
-      "Developed Spring Boot APIs for e-reporting system.",
-      "Improved SQL performance by 25% on large datasets.",
-      "Automated workflows reducing manual effort by 60%.",
-      "Fixed 15+ backend issues."
-    ]
+      "Automated UI test cases for Trading Grid Online, identifying and reporting multiple critical defects.",
+      "Improved system reliability by contributing to bug tracking and defect resolution workflows.",
+      "Learned and applied Spring Boot to contribute backend service logic for the e-Reporting module.",
+      "Enhanced SQL query performance by ~25% on large datasets.",
+      "Automated workflows reducing manual processing effort by ~60%."
+    ],
+    "codeSnippet": {
+      "stack": [
+        "Spring Boot",
+        "SQL",
+        "UFT One"
+      ],
+      "impact": [
+        "25% query performance improvement",
+        "60% reduction in manual effort",
+        "Improved product stability via defect identification"
+      ]
+    }
   }
 ]

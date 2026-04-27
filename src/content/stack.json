@@ -1,6 +1,0 @@
-{
-  "backend": ["Java", "Spring Boot", "Node.js"],
-  "frontend": ["React", "JavaScript"],
-  "database": ["MySQL", "MongoDB"],
-  "tools": ["Docker", "Git"]
-}

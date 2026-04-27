@@ -1,12 +1,24 @@
 {
   "primary": {
-    "value": "650+",
+    "value": "750+",
     "label": "LeetCode Problems Solved"
   },
   "secondary": [
-    { "label": "CodeChef", "value": "3★" },
-    { "label": "Codeforces", "value": "Pupil" },
-    { "label": "SIH", "value": "Runner-Up" },
-    { "label": "Production Releases", "value": "12+" }
+    {
+      "value": "1652",
+      "label": "LeetCode Max Rating"
+    },
+    {
+      "label": "CodeChef",
+      "value": "3★"
+    },
+    {
+      "label": "Codeforces",
+      "value": "Pupil"
+    },
+    {
+      "label": "SIH",
+      "value": "Runner-Up"
+    }
   ]
 }

@@ -40,47 +40,49 @@ const Experience = () => {
 
                   {/* Code Snippet Container */}
                   <div className={`md:w-1/2 w-full flex flex-col pl-12 md:pl-0 mt-8 md:mt-0 ${isLeft ? 'md:pl-16 md:items-start' : 'md:pr-16 md:items-end'}`}>
-                    <div className="w-full max-w-lg border border-primary/20 rounded-xl bg-gradient-to-br from-[#0d1220] to-[#0a0e1a] overflow-hidden shadow-xl shadow-primary/5 hover:-translate-y-2 transition-all duration-300 hover:shadow-primary/10 hover:border-primary/40 text-left group-hover:border-primary/30">
+                    <div className="w-full max-w-lg border border-[#1e2d40] rounded-xl bg-[#0d1117] overflow-hidden shadow-2xl hover:-translate-y-2 transition-all duration-300 hover:shadow-[0_0_30px_rgba(93,202,165,0.1)] group-hover:border-primary/40 text-left">
                       
                       {/* Window Header */}
-                      <div className="h-8 border-b border-outline-variant/50 bg-white/5 flex items-center px-4 gap-2 backdrop-blur-sm">
-                        <div className="w-2.5 h-2.5 rounded-full bg-outline-variant group-hover:bg-error/80 transition-colors"></div>
-                        <div className="w-2.5 h-2.5 rounded-full bg-outline-variant group-hover:bg-secondary/80 transition-colors"></div>
-                        <div className="w-2.5 h-2.5 rounded-full bg-outline-variant group-hover:bg-primary/80 transition-colors"></div>
-                        <span className="ml-auto font-code-block text-[10px] text-outline opacity-70">
-                          {isLeft ? 'payload.json' : 'task.sh'}
-                        </span>
+                      <div className="h-9 bg-[#010409] flex items-center justify-between px-4 border-b border-[#1e2d40]">
+                        <div className="flex gap-2">
+                          <div className="w-3 h-3 rounded-full bg-[#FF5F56] border border-[#E0443E]/50"></div>
+                          <div className="w-3 h-3 rounded-full bg-[#FFBD2E] border border-[#DEA123]/50"></div>
+                          <div className="w-3 h-3 rounded-full bg-[#27C93F] border border-[#1AAB29]/50"></div>
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <span className="material-symbols-outlined text-[13px] text-[#EF9F27]">data_object</span>
+                          <span className="font-code-block text-[11px] text-[#6e7f96] tracking-wider">payload.json</span>
+                        </div>
+                        <div className="w-12"></div> {/* Spacer for perfect centering */}
                       </div>
                       
                       {/* Window Content */}
-                      <pre className="p-5 font-code-block text-[13px] text-on-surface-variant overflow-x-auto leading-relaxed">
-                        {isLeft ? (
-                          <>
-                            <span className="text-outline-variant">{"{"}</span>{"\n"}
-                            <span className="text-primary">  "role"</span>: <span className="text-[#AFA9EC]">"{exp.codeSnippet?.role || exp.role}"</span>,{"\n"}
-                            <span className="text-primary">  "stack"</span>: [{(exp.codeSnippet?.stack || ['Java', 'Spring']).map(s => <span className="text-[#AFA9EC]" key={s}>"{s}"</span>).reduce((prev, curr) => [prev, ', ', curr])}],{"\n"}
-                            <span className="text-primary">  "impact"</span>: [
-                            {(exp.codeSnippet?.impact || exp.points).map((imp, idx, arr) => (
-                              <div key={idx} className="pl-4">
-                                <span className="text-[#AFA9EC]">"{imp}"</span>{idx < arr.length - 1 ? ',' : ''}
-                              </div>
+                      <div className="p-5 font-code-block text-[13px] overflow-x-auto w-full leading-[24px]">
+                        <div className="text-[#8b949e] px-2 -mx-2 hover:bg-white/[0.03] rounded transition-colors cursor-text">{"{"}</div>
+                        
+                        <div className="flex group/line hover:bg-white/[0.03] px-2 -mx-2 rounded transition-colors cursor-text">
+                          <span className="text-[#79c0ff] whitespace-pre">  "stack"</span><span className="text-[#8b949e]">{"\u00A0: [\u00A0"}</span>
+                          <div className="flex flex-wrap gap-x-1 flex-1">
+                            {(exp.codeSnippet?.stack || ['Java', 'Spring']).map((s, idx, arr) => (
+                              <span key={idx}>
+                                <span className="text-[#a5d6ff]">"{s}"</span>{idx < arr.length - 1 ? <span className="text-[#8b949e]">,</span> : ''}
+                              </span>
                             ))}
-                            {"  ]\n"}
-                            <span className="text-outline-variant">{"}"}</span>
-                          </>
-                        ) : (
-                          <>
-                            <span className="text-outline"># Intern assignments</span><br/>
-                            <span className="text-[#EF9F27]">echo</span> <span className="text-[#AFA9EC]">"Developed e-reporting APIs"</span><br/>
-                            <span className="text-[#EF9F27]">./deploy_poc.sh</span> --env=staging<br/>
-                            <span className="text-primary mt-3 block flex items-center gap-2">
-                              <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-                              Status: Completed successfully
-                            </span>
-                          </>
-                        )}
-                      </pre>
+                            <span className="text-[#8b949e]"> ],</span>
+                          </div>
+                        </div>
 
+                        <div className="text-[#79c0ff] hover:bg-white/[0.03] px-2 -mx-2 rounded transition-colors whitespace-pre cursor-text">  "impact"<span className="text-[#8b949e]">: [</span></div>
+                        
+                        {(exp.codeSnippet?.impact || exp.points).map((imp, idx, arr) => (
+                          <div key={idx} className="flex pl-6 hover:bg-white/[0.03] px-2 -mx-2 rounded transition-colors cursor-text">
+                            <span className="text-[#a5d6ff]">"{imp}"</span>
+                            <span className="text-[#8b949e]">{idx < arr.length - 1 ? ',' : ''}</span>
+                          </div>
+                        ))}
+                        <div className="text-[#8b949e] hover:bg-white/[0.03] px-2 -mx-2 rounded transition-colors whitespace-pre cursor-text">  ]</div>
+                        <div className="text-[#8b949e] hover:bg-white/[0.03] px-2 -mx-2 rounded transition-colors cursor-text px-2 -mx-2">{"}"}</div>
+                      </div>
                     </div>
                   </div>
                   

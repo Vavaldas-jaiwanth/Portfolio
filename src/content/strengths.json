@@ -1,22 +1,41 @@
 [
   {
     "title": "Backend Engineering",
-    "points": ["REST APIs (Java, Spring Boot)", "Microservices Architecture", "Query Optimization"]
+    "points": [
+      "REST APIs (Java, Spring Boot, JAX-RS)",
+      "Microservices Architecture",
+      "Async & Event-driven Workflows"
+    ]
   },
   {
     "title": "Performance Optimization",
-    "points": ["Overhead Reduction: 30%", "Query Speedup: 25%"]
+    "points": [
+      "System Overhead Reduction: ~30%",
+      "SQL Query Optimization: ~25%"
+    ]
   },
   {
     "title": "System Design",
-    "points": ["Real-time Systems", "Distributed Backend Arch"]
+    "points": [
+      "Real-time Data Processing Systems",
+      "Workflow & Schema Design",
+      "Scalable Backend Architecture"
+    ]
   },
   {
     "title": "Problem Solving",
-    "points": ["650+ LeetCode Solved", "Advanced DSA Application"]
+    "points": [
+      "LeetCode Max Rating: 1652",
+      "750+ Problems Solved",
+      "Strong DSA & Algorithmic Thinking"
+    ]
   },
   {
-    "title": "Production Readiness",
-    "points": ["12+ Stable Releases", "Zero Production Incidents"]
+    "title": "AI Integration",
+    "points": [
+      "Stable Diffusion Pipelines",
+      "LLM & Prompt Engineering",
+      "AI-powered Application Integration"
+    ]
   }
 ]

@@ -1,21 +1,39 @@
 {
-  "backend": {
-    "languages": ["Java"],
-    "frameworks": ["Spring Boot"],
-    "architecture": ["Microservices", "REST APIs"],
-    "patterns": ["Async Processing", "Event-driven"],
-    "focus": ["Performance Optimization", "Scalability"]
-  },
-  "data": {
-    "databases": ["PostgreSQL", "MongoDB"],
-    "concepts": ["Indexing", "Query Optimization"],
-    "design": ["Schema Design", "Normalization"],
-    "scale": ["Large dataset handling"]
-  },
-  "infra": {
-    "tools": ["Docker", "Git"],
-    "deployment": ["CI/CD pipelines"],
-    "workflow": ["Agile", "Code Reviews"],
-    "environment": ["Linux"]
-  }
+  "backend": [
+    "Java",
+    "Spring Boot",
+    "Jakarta EE",
+    "Node.js",
+    "Express",
+    "C",
+    "C++"
+  ],
+  "frontend": [
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "BootStrap",
+    "Tailwind CSS"
+  ],
+  "databases": [
+    "MySQL",
+    "PostgreSQL",
+    "MongoDB",
+    "SAP HANA"
+  ],
+  "tools": [
+    "Docker",
+    "Git",
+    "Postman",
+    "UFT One"
+  ],
+  "AI & cloud": [
+    "Python",
+    "Stable Diffusion",
+    "Gen AI",
+    "AWS (S3, EC2, IAM)",
+    "AWS Glue",
+    "AWS Athena"
+  ]
 }
